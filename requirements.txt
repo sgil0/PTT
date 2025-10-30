@@ -1,0 +1,12 @@
+# Dépendances pour le module d'optimisation de prompts
+
+# LlamaIndex - Framework principal pour l'IA
+llama-index>=0.10.0
+llama-index-llms-openai>=0.1.0
+llama-index-embeddings-openai>=0.1.0
+
+# OpenAI - API pour les modèles GPT
+openai>=1.12.0
+
+# Dépendances supplémentaires
+python-dotenv>=1.0.0  # Pour la gestion des variables d'environnement
